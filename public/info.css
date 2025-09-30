@@ -1,0 +1,45 @@
+/* public/info.css */
+
+body {
+    font-family: 'Courier New', monospace;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    background: #1e1e2f;
+    color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  h1 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+    color: #ffcc00;
+  }
+  
+  p {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    color: #ddd;
+  }
+  
+  button {
+    padding: 10px 20px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #1e1e2f;
+    background-color: #ffcc00;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #ffaa00;
+    transform: scale(1.05);
+  }
+  
